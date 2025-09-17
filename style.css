@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-weight: bold;
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 1000px; 
+  max-width: 100%;
+}
+
+table.timetable td:first-child {
+  background-color: grey;
+}
+
+th, td {
+  border: 1px solid #000; 
+  padding: 8px;
+  text-align: center;
+}
+
+thead th {
+  background-color: gray;
+  font-weight: bold;
+  font-size: larger;
+}
+
+.break {
+  background-color: #ffe0b2;
+  font-weight: bold;
+}
+.lunch {
+  background-color: #c8e6c9;
+  font-weight: bold;
+}
+.end {
+  background-color: #b2ebf2;
+  font-weight: bold;
+}
+
+.colored-column {
+  background-color: gray;
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  margin: 20px 0;
+  text-align: center;
+  font-weight: bolder;
+  font-size: xx-large;
+  margin-bottom: 20px 0;
+}
